@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cmt-analyzer
+    runtime: python
+    buildCommand: pip install -r requirements_ultimate.txt
+    startCommand: python app_ultimate.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: PORT
+        generateValue: true
